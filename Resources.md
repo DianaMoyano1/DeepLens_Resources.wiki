@@ -54,3 +54,5 @@ Learn AWS from scratch from one of the top rated courses in the world.
 https://queensu.udemy.com/course/aws-certified-associate-architect-developer-sysops-admin/
 Videos, labs & practice exams - AWS Certified (Solutions Architect, Developer, SysOps Administrator, Cloud Practitioner)
 34.5 hours on-demand video. Requirements: The student will require an AWS account to complete hands on labs sessions.
+
+# About DeepLens
