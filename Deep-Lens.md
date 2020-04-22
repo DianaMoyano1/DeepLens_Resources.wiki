@@ -1,5 +1,9 @@
 # About DeepLens
 
+## Machine Learning Lens
+https://d1.awsstatic.com/whitepapers/architecture/wellarchitected-Machine-Learning-Lens.pdf
+AWS Well-Architected Framework (April 2020)
+
 ## AWS DeepLens Recipes
 https://www.awsdeeplens.recipes/
 Curated tutorials on how to build ML-powered applications with DeepLens
@@ -15,6 +19,4 @@ https://docs.aws.amazon.com/deeplens/latest/dg/what-is-deeplens.html
 https://aws.amazon.com/deeplens/community-projects/
 Including Hackatons
 
-## Machine Learning Lens
-https://d1.awsstatic.com/whitepapers/architecture/wellarchitected-Machine-Learning-Lens.pdf
-AWS Well-Architected Framework (April 2020)
+
